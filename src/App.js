@@ -98,6 +98,7 @@ function Footer() {
   );
 }
 
+
 function Home() {
   return (
     <div className="container-fluid p-0">
@@ -368,7 +369,7 @@ function App() {
   return (
     <div>
       <Navbar />
-      <div style={{ paddingTop: '70px' }}>
+      <div>
         <section id="home"><Home /></section>
         <section id="about"><About /></section>
         <section id="projects"><Projects /></section>
